@@ -1,0 +1,9 @@
+mode,sf,bw_khz,coding_rate,frames_per_packet,packet_bytes,packets,preamble_symbols,ldro,packet_airtime_ms,ideal_capture_to_full_rx_s,ideal_under_10s,short_est_play_start_mean_s,floors_9_to_1_est_play_start_s,outdoor_77m_rx_only_est_play_start_s,sessions,all_est_starts_under_10s,all_est_finishes_under_10s
+1,11,125,CR 4/5,25,94,3,16,1,2183.168,7.5495,yes,7.6407,7.6335,7.6097,3,yes,no
+2,11,125,CR 4/6,25,94,3,16,1,2527.232,8.5817,yes,8.6734,8.6707,8.6417,3,yes,no
+3,11,250,CR 4/5,25,94,3,16,0,968.704,3.9687,yes,4.0531,4.0523,4.0142,3,yes,yes
+4,11,250,CR 4/6,25,94,3,16,0,1116.160,4.3485,yes,4.4345,4.4348,4.4159,3,yes,yes
+5,12,125,CR 4/5,25,94,3,16,1,4038.656,13.1160,no,13.2125,13.2015,13.1766,3,no,no
+6,12,125,CR 4/6,25,94,3,16,1,4661.248,14.9837,no,15.0787,15.0762,15.0461,3,no,no
+7,12,250,CR 4/5,25,94,3,16,1,2019.328,7.0580,yes,7.1494,7.1524,7.1235,3,yes,no
+8,12,250,CR 4/6,25,94,3,16,1,2330.624,7.9919,yes,8.0830,8.0792,8.0547,4,yes,no
